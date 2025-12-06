@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversor de Métricas USA ↔ Europa</title>
+
+    <!-- ESPACIO PARA PEGAR TU CÓDIGO DE ADSENSE -->
+    <!-- EJEMPLO:
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=TU_ID" crossorigin="anonymous"></script>
+    -->
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f6f6f6;
+            color: #333;
+        }
+        header {
+            background: #0074ff;
+            color: white;
+            padding: 15px;
+            text-align: center;
+            font-size: 1.4em;
+        }
+        nav {
+            background: #ffffff;
+            padding: 10px;
+            text-align: center;
+            border-bottom: 1px solid #ddd;
+        }
+        nav a {
+            margin: 0 15px;
+            color: #0074ff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .container {
+            max-width: 700px;
+            margin: 20px auto;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px #ccc;
+        }
+        h2 {
+            color: #0074ff;
+            margin-top: 0;
+        }
+        .box {
+            margin-bottom: 25px;
+        }
+        input {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            margin-bottom: 10px;
+        }
+        button {
+            width: 100%;
+            padding: 10px;
+            background: #0074ff;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+        button:hover {
+            background: #005bd1;
+        }
+        .output {
+            margin-top: 10px;
+            font-size: 1.1em;
+            font-weight: bold;
+        }
+        footer {
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+            font-size: 0.9em;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+
+<header>Conversor de Métricas USA ↔ Europa</header>
+
+<nav>
+    <a href="index.html">Inicio</a>
+    <a href="privacidad.html">Privacidad</a>
+    <a href="contacto.html">Contacto</a>
+</nav>
+
+<div class="container">
+
+    <!-- Anuncio superior -->
+    <!-- Pega aquí tu bloque de anuncio de display si deseas -->
+
+    <h2>Conversores principales</h2>
+
+    <!-- 1. Pulgadas ↔ Centímetros -->
+    <div class="box">
+        <h3>Pulgadas a Centímetros</h3>
+        <input id="inches" type="number" placeholder="Ingresa pulgadas">
+        <button onclick="convertInches()">Convertir</button>
+        <p id="outInches" class="output"></p>
+    </div>
+
+    <!-- 2. Millas ↔ Kilómetros -->
+    <div class="box">
+        <h3>Millas a Kilómetros</h3>
+        <input id="miles" type="number" placeholder="Ingresa millas">
+        <button onclick="convertMiles()">Convertir</button>
+        <p id="outMiles" class="output"></p>
+    </div>
+
+    <!-- 3. Fahrenheit ↔ Celsius -->
+    <div class="box">
+        <h3>Fahrenheit a Celsius</h3>
+        <input id="fahrenheit" type="number" placeholder="Ingresa grados Fahrenheit">
+        <button onclick="convertFahrenheit()">Convertir</button>
+        <p id="outFahrenheit" class="output"></p>
+    </div>
+
+    <!-- 4. Libras ↔ Kilos -->
+    <div class="box">
+        <h3>Libras a Kilos</h3>
+        <input id="pounds" type="number" placeholder="Ingresa libras">
+        <button onclick="convertPounds()">Convertir</button>
+        <p id="outPounds" class="output"></p>
+    </div>
+
+    <!-- 5. Galones ↔ Litros -->
+    <div class="box">
+        <h3>Galones a Litros</h3>
+        <input id="gallons" type="number" placeholder="Ingresa galones">
+        <button onclick="convertGallons()">Convertir</button>
+        <p id="outGallons" class="output"></p>
+    </div>
+
+</div>
+
+<footer>
+    © 2025 Conversor de Métricas | Todos los derechos reservados
+</footer>
+
+<script>
+function convertInches() {
+    const v = document.getElementById("inches").value;
+    const r = (v * 2.54).toFixed(2);
+    document.getElementById("outInches").innerText = `${v} pulgadas = ${r} cm`;
+}
+
+function convertMiles() {
+    const v = document.getElementById("miles").value;
+    const r = (v * 1.60934).toFixed(2);
+    document.getElementById("outMiles").innerText = `${v} millas = ${r} km`;
+}
+
+function convertFahrenheit() {
+    const v = document.getElementById("fahrenheit").value;
+    const r = ((v - 32) * 5/9).toFixed(2);
+    document.getElementById("outFahrenheit").innerText = `${v}°F = ${r}°C`;
+}
+
+function convertPounds() {
+    const v = document.getElementById("pounds").value;
+    const r = (v * 0.453592).toFixed(2);
+    document.getElementById("outPounds").innerText = `${v} libras = ${r} kg`;
+}
+
+function convertGallons() {
+    const v = document.getElementById("gallons").value;
+    const r = (v * 3.78541).toFixed(2);
+    document.getElementById("outGallons").innerText = `${v} galones = ${r} litros`;
+}
+</script>
+
+</body>
+</html>
